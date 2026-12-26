@@ -5,7 +5,7 @@ scratch with a declarative `Jenkinsfile`.
 
 ## Pipeline diagram
 
-![Jenkins pipeline stages](docs/diagrams/devops_task2_jenkins.png)
+<p align="center"><img src="docs/diagrams/devops_task2_jenkins.png" alt="Jenkins pipeline stages" width="423"></p>
 
 ## Repository contents
 
