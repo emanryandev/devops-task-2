@@ -1,24 +1,28 @@
-# devops-task-2
-# DevOps Internship - Task 2: Create a Simple Jenkins Pipeline for CI/CD
+# DevOps Task 2: Jenkins Declarative Pipeline
 
-##  Objective
-This repository contains the deliverables for Task 2 of the Elevate Labs DevOps Internship. The primary goal is to set up a basic Jenkins pipeline to automate the CI/CD workflow, integrating version control with continuous integration stages.
+CI/CD exercise from the Elevate Labs DevOps internship: a Jenkins pipeline configured from
+scratch with a declarative `Jenkinsfile`.
 
-## Tools Used
-* **CI/CD Server:** Jenkins (Containerized via Docker)
-* **Version Control:** Git & GitHub
-* **Pipeline as Code:** Declarative `Jenkinsfile`
+## Pipeline diagram
 
-##  Repository Structure
-* `Jenkinsfile`: The core declarative pipeline script defining the automation stages.
-* `app.js` & `package.json`: A dummy Node.js application structure to represent the project workload.
+![Jenkins pipeline stages](docs/diagrams/devops_task2_jenkins.png)
 
-##  Pipeline Architecture
-The Jenkins pipeline is successfully integrated with this GitHub repository and is triggered to execute the following stages:
-1. **Checkout:** Pulls the latest source code directly from the GitHub repository.
-2. **Build:** Simulates the application build process and artifact compilation.
-3. **Test:** Simulates running unit tests to ensure code quality and integrity.
-4. **Deploy:** Simulates the deployment of the validated application to the production environment.
+## Repository contents
 
-##  Conclusion
-Through this task, a full Jenkins CI/CD pipeline was successfully configured from scratch. It demonstrates a solid understanding of Pipeline as Code, stage definition, and automated workflow execution.
+| Path | Purpose |
+|---|---|
+| `Jenkinsfile` | Declarative pipeline definition |
+| `app.js`, `package.json` | Node.js application used as the pipeline workload |
+| `Dockerfile` | Container definition for the exercise |
+
+## Pipeline stages
+
+1. Checkout: pull the latest source code from GitHub.
+2. Build: simulate the application build.
+3. Test: simulate the unit test step.
+4. Deploy: simulate deployment of the validated application.
+
+## Notes
+
+- Jenkins runs as a Docker container; the pipeline is stored in source control as code.
+- Stages other than checkout are simulated for the exercise.
